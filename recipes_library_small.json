@@ -1,0 +1,124 @@
+{
+  "cuisines": {
+    "Italian": {
+      "recipes": {
+        "Margherita Pizza": {
+          "ingredients": [
+            "Pizza Dough",
+            "Tomato Sauce",
+            "Mozzarella",
+            "Basil",
+            "Olive Oil"
+          ],
+          "ratings": [5, 4, 5, 3, 5, 4]
+        },
+        "Spaghetti Carbonara": {
+          "ingredients": [
+            "Spaghetti",
+            "Eggs",
+            "Pancetta",
+            "Parmesan",
+            "Black Pepper",
+            "Salt"
+          ],
+          "ratings": [4, 5, 5, 4, 4]
+        },
+        "Pesto Pasta": {
+          "ingredients": [
+            "Pasta",
+            "Basil",
+            "Pine Nuts",
+            "Parmesan",
+            "Garlic",
+            "Olive Oil",
+            "Salt"
+          ],
+          "ratings": [3, 3, 4, 5, 4, 4, 5]
+        }
+      }
+    },
+    "Chinese":{},
+    "Mexican": {
+      "recipes": {
+        "Chicken Tacos": {
+          "ingredients": [
+            "Tortilla",
+            "Chicken",
+            "Onion",
+            "Tomato",
+            "Cilantro",
+            "Lime",
+            "Chili Powder"
+          ],
+          "ratings": [5, 4, 4, 3, 5, 4]
+        },
+        "Guacamole": {
+          "ingredients": [
+            "Avocado",
+            "Lime",
+            "Onion",
+            "Tomato",
+            "Cilantro",
+            "Salt",
+            "Pepper"
+          ],
+          "ratings": [5, 5, 4, 5, 5]
+        },
+        "Quesadilla": {
+          "ingredients": [
+            "Tortilla",
+            "Cheddar Cheese",
+            "Chicken",
+            "Olive Oil"
+          ],
+          "ratings": [3, 4, 4, 4, 2, 4, 3, 5]
+        }
+      }
+    },
+    "Turkish": {
+      "recipes": {
+        "Kuru Fasulye": {
+          "ingredients": [
+            "White Beans",
+            "Tomato Paste",
+            "Olive Oil",
+            "Onion",
+            "Salt",
+            "Pepper"
+          ],
+          "ratings": [5, 5, 4, 4, 4]
+        },
+        "Cacik": {
+          "ingredients": [
+            "Yogurt",
+            "Cucumber",
+            "Garlic",
+            "Olive Oil",
+            "Mint",
+            "Salt"
+          ],
+          "ratings": [4, 4, 5, 3, 5]
+        },
+        "Menemen": {
+          "ingredients": [
+            "Eggs",
+            "Tomato",
+            "Green Pepper",
+            "Salt",
+            "Black Pepper",
+            "Olive Oil"
+          ],
+          "ratings": [5, 5, 4, 4, 3, 4, 5, 4]
+        },
+        "Ayran": {
+          "ingredients": [
+            "Yogurt",
+            "Water",
+            "Salt"
+          ],
+          "ratings": []
+        }
+      }
+    }
+  }
+}
